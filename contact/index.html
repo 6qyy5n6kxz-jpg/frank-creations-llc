@@ -48,7 +48,7 @@
           <div class="section-heading left-aligned">
             <p class="eyebrow">Inquiry form</p>
             <h2>Check your date</h2>
-            <p>Share the essentials now. We will follow up for venue access, setup, power, and other technical details if they apply.</p>
+            <p>Select everything you’d like in one quote. For The Mockingbird in Graytown, choose any time Sunday–Wednesday or mornings only Thursday–Saturday. Friday evening rehearsal dinners use the private studio for up to 30 guests while the café stays open.</p>
           </div>
           <form id="contact-form"
             class="stacked-form"
@@ -67,6 +67,11 @@
               <label class="field"><span>Approximate guest count</span><input type="number" min="1" name="guestCount" placeholder="e.g. 75"></label>
             </div></section>
             <fieldset class="form-section form-service-selection"><legend>Requested services *</legend><div class="checkbox-grid" data-service-options>
+              <label class="checkbox-field"><input type="checkbox" name="requestedServices" value="The Mockingbird venue"> The Mockingbird venue</label>
+              <label class="checkbox-field"><input type="checkbox" name="requestedServices" value="Food and beverages"> Food and beverages</label>
+              <label class="checkbox-field"><input type="checkbox" name="requestedServices" value="Duo Live Music — A Change Of Plans"> A Change of Plans · live duo</label>
+              <label class="checkbox-field"><input type="checkbox" name="requestedServices" value="Wine &amp; Canvas Private Event"> Wine &amp; Canvas Private Event</label>
+              <label class="checkbox-field"><input type="checkbox" name="requestedServices" value="Cookies &amp; Canvas"> Cookies &amp; Canvas</label>
               <label class="checkbox-field"><input type="checkbox" name="requestedServices" value="Photo Booth"> Photo Booth</label>
               <label class="checkbox-field"><input type="checkbox" name="requestedServices" value="High Peak Tent"> High Peak Tent</label>
               <label class="checkbox-field"><input type="checkbox" name="requestedServices" value="Uplighting"> Uplighting</label>
@@ -74,12 +79,10 @@
               <label class="checkbox-field"><input type="checkbox" name="requestedServices" value="Wireless Microphone"> Wireless Microphone</label>
               <label class="checkbox-field"><input type="checkbox" name="requestedServices" value="Ceremony Audio"> Ceremony Audio</label>
               <label class="checkbox-field"><input type="checkbox" name="requestedServices" value="Solo Live Music — Devin Frank"> Solo Live Music — Devin Frank</label>
-              <label class="checkbox-field"><input type="checkbox" name="requestedServices" value="Duo Live Music — A Change Of Plans"> Duo Live Music — A Change Of Plans</label>
-              <label class="checkbox-field"><input type="checkbox" name="requestedServices" value="Wine &amp; Canvas Private Event"> Wine &amp; Canvas Private Event</label>
               <label class="checkbox-field"><input type="checkbox" name="requestedServices" value="General Inquiry"> General Inquiry</label>
               <label class="checkbox-field"><input type="checkbox" name="requestedServices" value="Not Sure Yet"> Not Sure Yet</label>
             </div></fieldset>
-            <section class="form-section"><label class="field"><span>Tell us about your event</span><textarea name="message" rows="5" placeholder="Event type, ideas, timing, questions, or anything else that would help us understand what you need."></textarea></label></section>
+            <section class="form-section"><label class="field"><span>Tell us about your event, preferred time and package</span><textarea name="message" rows="5" placeholder="Event type, ideas, timing, questions, or anything else that would help us understand what you need."></textarea></label></section>
             <input type="hidden" name="category" value="Event Inquiry">
             <input type="hidden" name="eventType" value="">
             <input type="hidden" name="estimatedStartingTotal" data-estimated-total value="">
@@ -101,6 +104,16 @@
   </main>
   <div data-site-footer></div>
   <script type="module" src="../assets/js/main.js"></script>
+  <script>
+    const inquiryParams = new URLSearchParams(location.search);
+    if (inquiryParams.get('venue') === 'mockingbird') {
+      const venueField = document.querySelector('input[name="eventLocation"]');
+      if (!venueField.value) venueField.value = 'The Mockingbird on Mill Road, Graytown, OH';
+      const note = document.querySelector('textarea[name="message"]');
+      const plan = inquiryParams.get('eventType');
+      if (plan && !note.value) note.value = 'Please send details for ' + plan.slice(0, 80) + ' at The Mockingbird. ';
+    }
+  </script>
   <script type="module" src="../assets/js/contact.js"></script>
 </body>
 </html>
