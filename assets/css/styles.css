@@ -8377,3 +8377,30 @@ body[data-page="about"] .about-hero-light .button-secondary:focus-visible {
 .footer-newsletter { margin: 28px 0 8px; padding-top: 24px; border-top: 1px solid rgba(255, 255, 255, .16); }
 .footer-newsletter .fcn-form { max-width: 560px; }
 .footer-newsletter .fcn-form h3 { color: #fff; }
+
+/* Packages page: "When you can book it" cards on a light section */
+body[data-page="packages"] .packages-space .feature-card {
+  min-height: 0;
+  padding: 1.35rem;
+  background: rgba(255, 253, 249, 0.92);
+  border: 1px solid rgba(157, 115, 31, 0.2);
+  box-shadow: 0 12px 32px rgba(47, 35, 25, 0.07);
+  color: #231f1b;
+}
+
+body[data-page="packages"] .packages-space .feature-card h3 {
+  margin: 0 0 0.55rem;
+  font-size: 1.15rem;
+  color: #231f1b;
+}
+
+body[data-page="packages"] .packages-space .feature-card p:not(.card-kicker) {
+  margin: 0;
+  font-size: 0.92rem;
+  line-height: 1.55;
+  color: #4a423a;
+}
+
+body[data-page="packages"] .packages-space .feature-card .card-kicker {
+  color: #9d731f;
+}

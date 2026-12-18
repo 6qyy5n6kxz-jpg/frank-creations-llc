@@ -4,9 +4,9 @@ const page = document.body.dataset.page || "";
 const siteRoot = document.body.dataset.siteRoot || ".";
 
 const navItems = [
-  { id: "services", label: "Services", href: "/services/", activePages: ["music"] },
-  { id: "enhancements", label: "Event Enhancements", href: "/event-enhancements/", activePages: ["enhancements", "photo-booth"] },
-  { id: "packages", label: "Packages", href: "/packages/" },
+  { id: "packages", label: "Host at The Mockingbird", href: "/packages/", activePages: ["graduation"] },
+  { id: "services", label: "Our Brands", href: "/services/", activePages: ["music"] },
+  { id: "photo-booth", label: "Photo Booth", href: "/photo-booth/" },
   { id: "about", label: "About", href: "/about/" },
   { id: "contact", label: "Contact", href: "/contact/" }
 ];
@@ -140,16 +140,16 @@ if (footerTarget) {
             </a>
             <h3>Frank Creations LLC</h3>
             <p>Events &bull; Entertainment &bull; Experiences</p>
-            <p>Serving Northwest Ohio and Southeast Michigan</p>
+            <p>Private events at The Mockingbird on Mill Road, Graytown, Ohio</p>
           </div>
           <div>
             <h3>Explore</h3>
             <p><a href="${resolveSitePath("/")}">Home</a></p>
-            <p><a href="${resolveSitePath("/services/")}">All Services</a></p>
-            <p><a href="${resolveSitePath("/event-enhancements/")}">Event Enhancements</a></p>
-            <p><a href="${resolveSitePath("/packages/")}">Packages</a></p>
+            <p><a href="${resolveSitePath("/packages/")}">Host at The Mockingbird</a></p>
             <p><a href="${resolveSitePath("/graduation-parties/")}">Graduation Parties</a></p>
-            <p><a href="${resolveSitePath("/photo-booth/")}">Photo Booth Rentals</a></p>
+            <p><a href="${resolveSitePath("/services/")}">Our Brands</a></p>
+            <p><a href="${resolveSitePath("/photo-booth/")}">Digital Photo Booth</a></p>
+            <p><a href="https://themockingbirdonmillroad.com/" target="_blank" rel="noopener noreferrer">The Mockingbird ↗</a></p>
             <p><a href="https://wineandcanvas.com/toledo/" target="_blank" rel="noopener noreferrer">Wine & Canvas Toledo ↗</a></p>
             <p><a href="https://devinfranklive.com/" target="_blank" rel="noopener noreferrer">Devin Frank Live ↗</a></p>
             <p><a href="https://achangeofplansmusic.com/" target="_blank" rel="noopener noreferrer">A Change Of Plans Music ↗</a></p>
@@ -159,8 +159,8 @@ if (footerTarget) {
           </div>
           <div>
             <h3>Brand Family</h3>
-            <p>Frank Creations LLC brings together event rentals, live music, paint parties, kids art events, and creative experiences across Northwest Ohio and Southeast Michigan.</p>
-            <a class="button button-primary footer-cta" href="${resolveSitePath("/contact/")}">Request Availability</a>
+            <p>Frank Creations LLC connects The Mockingbird, A Change of Plans, Devin Frank Live, Wine &amp; Canvas Toledo and a digital photo booth, so one inquiry can cover the venue, the music and the fun.</p>
+            <a class="button button-primary footer-cta" href="${resolveSitePath("/contact/?venue=mockingbird&services=The%20Mockingbird%20venue")}">Book The Mockingbird</a>
             <nav class="footer-contact-links" aria-label="Contact and social links">
               <a href="https://www.facebook.com/AChangeOfPlans419" target="_blank" rel="noopener noreferrer">Facebook</a>
               <a href="https://www.instagram.com/AChangeofPlansduo" target="_blank" rel="noopener noreferrer">Instagram</a>
@@ -170,7 +170,7 @@ if (footerTarget) {
             </nav>
           </div>
         </div>
-        <div class="footer-newsletter" data-newsletter-signup="frank-creations" data-title="Event ideas & rental specials" data-description="Seasonal rental specials, new photo booth backdrops and party ideas. A few emails a year." data-button="Sign me up" data-theme="dark"></div>
+        <div class="footer-newsletter" data-newsletter-signup="frank-creations" data-title="Event ideas from The Mockingbird" data-description="Open private-event dates, seasonal party ideas and new photo booth backdrops. A few emails a year." data-button="Sign me up" data-theme="dark"></div>
         <p class="footer-legal">&copy; <span data-current-year></span> Frank Creations LLC.</p>
       </div>
     </footer>

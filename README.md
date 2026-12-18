@@ -91,7 +91,10 @@ Fields:
 - The display fetches the current snapshot from `studio-display-sync` and re-checks it every five minutes. The copy on `main` remains a last-known-good fallback if the remote snapshot is temporarily unavailable.
 - If the display is ever hosted on the Wine & Canvas origin itself, the page still keeps its direct live WordPress event fetch as a fallback path.
 
-## Current launch scope
+## Positioning (December 2026)
+Frank Creations is now a feeder for Devin's other businesses, led by private-event bookings at The Mockingbird on Mill Road (Graytown, OH). Tent, uplighting, speaker and microphone rentals are retired: /event-enhancements/ redirects to /packages/, which now holds The Mockingbird private-event packages. /services/ is the "Our Brands" hub (The Mockingbird, A Change of Plans, Devin Frank Live, Wine & Canvas Toledo, photo booth).
+
+Current launch scope
 
 - Home page for the umbrella brand
 - External music-service routing to dedicated brand websites:

@@ -53,14 +53,10 @@ if (contactForm && contactFeedback) {
 
     const aliases = [];
     if (/booth/i.test(service)) aliases.push("Photo Booth");
-    if (/tent/i.test(service)) aliases.push("High Peak Tent");
-    if (/graduation celebration package/i.test(service)) aliases.push("High Peak Tent", "Photo Booth");
-    if (/backyard party package/i.test(service)) aliases.push("High Peak Tent", "Event Audio / Speaker", "Wireless Microphone");
-    if (/wedding enhancement package/i.test(service)) aliases.push("Photo Booth", "Uplighting", "Event Audio / Speaker", "Wireless Microphone");
-    if (/complete outdoor celebration package/i.test(service)) aliases.push("High Peak Tent", "Photo Booth", "Uplighting", "Event Audio / Speaker", "Wireless Microphone");
-    if (/speaker/i.test(service)) aliases.push("Event Audio / Speaker");
-    if (/audio/i.test(service) && !/ceremony/i.test(service)) aliases.push("Event Audio / Speaker");
-    if (/ceremony/i.test(service)) aliases.push("Ceremony Audio");
+    // Retired rental packages from older links now map to the closest current offering.
+    if (/graduation celebration package/i.test(service)) aliases.push("The Mockingbird venue", "Photo Booth");
+    if (/wedding enhancement package|live music & photo booth package/i.test(service)) aliases.push("Photo Booth");
+    if (/tent|uplight|speaker|audio|microphone|backyard party package|complete outdoor celebration package/i.test(service)) aliases.push("Not Sure Yet");
     if (/a change of plans|duo.*music|duo.*live/i.test(service)) aliases.push("Duo Live Music — A Change Of Plans");
     if (/solo.*music|solo.*live|devin.*frank/i.test(service)) aliases.push("Solo Live Music — Devin Frank");
     if (/live.*music|live.*event/i.test(service) && !/duo|solo|a change/i.test(service)) {
